@@ -382,18 +382,3 @@ SQLite has limited write concurrency. For high traffic:
 1. Reduce write frequency
 2. Use connection pooling
 3. Consider PostgreSQL for production
-
-## Setup Used
-
-**Development Environment:**
-- VSCode with GitHub Copilot
-- Claude AI for architecture guidance
-- Docker Desktop for local testing
-
-## License
-
-MIT License - See LICENSE file for details
-
-## Contact
-
-For questions or issues, contact: careers@lyftr.ai
