@@ -57,6 +57,16 @@ make logs
 make down
 ```
 
+## Setup Used
+
+- OS: Windows (PowerShell and Git Bash/MINGW64)
+- Container runtime: Docker Desktop with Docker Compose v2
+- Base image: python:3.11-slim (multi-stage build)
+- Networking: Exposes port 8000 on localhost
+- Storage: Named volume `db-data` mounting `/data` for SQLite
+- Tooling: GNU Make, `curl` for host-side testing
+- Defaults: `WEBHOOK_SECRET=testsecret`, `LOG_LEVEL=INFO`, `DATABASE_URL=sqlite:////data/app.db`
+
 ## API Endpoints
 
 ### 1. POST /webhook
